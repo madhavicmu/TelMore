@@ -1,0 +1,14 @@
+* text=auto eol=lf
+
+*.pdf binary
+*.zip binary
+
+*.css diff=css
+*.html diff=html
+*.md diff=markdown
+*.php diff=php
+*.pl diff=perl
+*.pm diff=perl
+
+# Kept exactly as published in 2006.
+/engine/lib_* -text

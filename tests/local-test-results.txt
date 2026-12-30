@@ -1,0 +1,16 @@
+PASS noun 1 vaad'u 15
+PASS noun 2 pustakamu 15
+PASS noun 3 puli 15
+PASS noun 3.1 chiit'i 14
+PASS noun 3.2 kood'u 15
+PASS noun 3.3 mullu 15
+PASS noun 3.4 niiru 15
+PASS noun 3.5 cheyyi 15
+PASS noun 3.6 cheinu 15
+PASS noun 3.8 kaalu 15
+PASS verb vinut'a 1.1 105
+PASS verb kooyut'a 2 105
+PASS verb geluchut'a 3 105
+PASS verb aad'ut'a 1.2 105
+PASS HTTP, validation, private files
+PASS experimental Unicode example, batch JSON/CSV/TSV and documentation
