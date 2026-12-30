@@ -1,0 +1,8 @@
+# Only what the Dockerfile copies.
+*
+!common.php
+!extensions.php
+!engine
+!public
+!docker/Caddyfile
+!docker/php.ini

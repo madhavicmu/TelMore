@@ -1,0 +1,61 @@
+{
+	# TLS ends at the host nginx; this server is only published on loopback.
+	auto_https off
+	admin off
+	persist_config off
+
+	servers {
+		trusted_proxies static private_ranges
+	}
+
+	frankenphp {
+		# The default, twice the CPU limit, is 2 threads: two slow batches would
+		# block the site and its health check. The threads mostly wait for Perl.
+		num_threads 8
+	}
+}
+
+# nginx strips /TelMore/, so the site is served from the root here. Its links
+# are all relative, so it needs no knowledge of the prefix.
+:{$SERVER_PORT:8080} {
+	root /app/public
+	encode zstd br gzip
+
+	log {
+		output stdout
+		format filter {
+			wrap console
+			fields {
+				request>headers>Cookie delete
+				request>headers>Authorization delete
+			}
+		}
+	}
+
+	# batch.php refuses more than 16 KiB itself; this stops larger bodies first.
+	request_body {
+		max_size 16KiB
+	}
+
+	# nginx adds the nosniff, frame, referrer, permissions and HSTS headers to
+	# every response, so they are not repeated here.
+	header {
+		-Server
+		-X-Powered-By
+	}
+
+	# The pages have no scripts, images or inline styles. Browsers may render
+	# PDFs with their own scripts and styles, so the paper is left out.
+	@pages not path *.pdf
+	header @pages Content-Security-Policy "default-src 'none'; style-src 'self'; form-action 'self'; base-uri 'none'; frame-ancestors 'self'"
+
+	# Not fingerprinted, so only cached for an hour.
+	@static path *.css *.pdf *.zip *.tsv *.json /LICENSE
+	header @static Cache-Control "public, max-age=3600"
+
+	# php_server's default sends unknown paths to index.php, which would answer
+	# them with the home page and a 200.
+	php_server {
+		try_files {path} {path}/index.php =404
+	}
+}
