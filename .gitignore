@@ -1,0 +1,12 @@
+*.log
+.DS_Store
+Thumbs.db
+
+# Secrets and per-environment settings. TelMore has none; this keeps it so.
+.env
+.env.*
+
+__pycache__/
+
+/.idea
+/.vscode

@@ -1,0 +1,170 @@
+mode	lemma	class	key	label	form	form_telugu_experimental	unimorph_partial_unvalidated
+noun	puli	3	accPlNeut	"Accusative, Plural, Neutral"	pululanu	పులులను	N;ACC;PL;NEUT
+noun	puli	3	accSgNeut	"Accusative, Singular, Neutral"	pulini	పులిని	N;ACC;SG;NEUT
+noun	puli	3	datPlNeut	"Dative, Plural, Neutral"	pululaku	పులులకు	N;DAT;PL;NEUT
+noun	puli	3	datSgNeut	"Dative, Singular, Neutral"	puliki	పులికి	N;DAT;SG;NEUT
+noun	puli	3	genPlNeut	"Genitive, Plural, Neutral"	pulula	పులుల	N;GEN;PL;NEUT
+noun	puli	3	genPlNeut	"Genitive, Plural, Neutral"	pululayokka	పులులయొక్క	N;GEN;PL;NEUT
+noun	puli	3	genSgNeut	"Genitive, Singular, Neutral"	puli	పులి	N;GEN;SG;NEUT
+noun	puli	3	genSgNeut	"Genitive, Singular, Neutral"	puliyokka	పులియొక్క	N;GEN;SG;NEUT
+noun	puli	3	insPlNeut	"Instrumental, Plural, Neutral"	pululacheita	పులులచెఇత	N;INS;PL;NEUT
+noun	puli	3	insPlNeut	"Instrumental, Plural, Neutral"	pululatoo	పులులతో	N;INS;PL;NEUT
+noun	puli	3	insSgNeut	"Instrumental, Singular, Neutral"	pulicheita	పులిచెఇత	N;INS;SG;NEUT
+noun	puli	3	insSgNeut	"Instrumental, Singular, Neutral"	pulitoo	పులితో	N;INS;SG;NEUT
+noun	puli	3	locPlNeut	"Locative, Plural, Neutral"	pululaloo	పులులలో	N;LOC;PL;NEUT
+noun	puli	3	locSgNeut	"Locative, Singular, Neutral"	puliloo	పులిలో	N;LOC;SG;NEUT
+noun	puli	3	locSgNeut	"Locative, Singular, Neutral"	puliyaandu	పులియాన్దు	N;LOC;SG;NEUT
+noun	puli	3	nomPlNeut	"Nominative, Plural, Neutral"	pululu	పులులు	N;NOM;PL;NEUT
+noun	puli	3	nomPlaNeut	"Nominative, Plural, Neutral (aut)"	pululu	పులులు	N;NOM;PL
+noun	puli	3	nomSgMasc	"Nominative, Singular, Masculine"	puli	పులి	N;NOM;SG;MASC
+noun	puli	3	vocPlNeut	"Vocative, Plural, Neutral"	pululaaraa	పులులారా	N;VOC;PL;NEUT
+noun	puli	3	vocSgNeut	"Vocative, Singular, Neutral"	"oo pulii"	"ఓ పులీ"	N;VOC;SG;NEUT
+verb	vinut'a	1.1	EpresPl1stFemn	"Present,Plural,1st person,Feminine,"	vin't'unnaamu	విణ్టున్నాము	V;PRS;PL;1;FEM
+verb	vinut'a	1.1	EpresPl1stFemn	"Present,Plural,1st person,Feminine,"	vin't'aamu	విణ్టాము	V;PRS;PL;1;FEM
+verb	vinut'a	1.1	EpresPl1stMasc	"Present,Plural,1st person,Masculine,"	vin't'unnaamu	విణ్టున్నాము	V;PRS;PL;1;MASC
+verb	vinut'a	1.1	EpresPl1stMasc	"Present,Plural,1st person,Masculine,"	vin't'aamu	విణ్టాము	V;PRS;PL;1;MASC
+verb	vinut'a	1.1	EpresPl1stNeut	"Present,Plural,1st person,Neutral,"	vin't'unnaamu	విణ్టున్నాము	V;PRS;PL;1;NEUT
+verb	vinut'a	1.1	EpresPl1stNeut	"Present,Plural,1st person,Neutral,"	vin't'aamu	విణ్టాము	V;PRS;PL;1;NEUT
+verb	vinut'a	1.1	EpresPl2ndFemn	"Present,Plural,2nd person,Feminine,"	vin't'unnaaru	విణ్టున్నారు	V;PRS;PL;2;FEM
+verb	vinut'a	1.1	EpresPl2ndFemn	"Present,Plural,2nd person,Feminine,"	vin't'aaru	విణ్టారు	V;PRS;PL;2;FEM
+verb	vinut'a	1.1	EpresPl2ndMasc	"Present,Plural,2nd person,Masculine,"	vin't'unnaaru	విణ్టున్నారు	V;PRS;PL;2;MASC
+verb	vinut'a	1.1	EpresPl2ndMasc	"Present,Plural,2nd person,Masculine,"	vin't'aaru	విణ్టారు	V;PRS;PL;2;MASC
+verb	vinut'a	1.1	EpresPl2ndNeut	"Present,Plural,2nd person,Neutral,"	vin't'unnaaru	విణ్టున్నారు	V;PRS;PL;2;NEUT
+verb	vinut'a	1.1	EpresPl2ndNeut	"Present,Plural,2nd person,Neutral,"	vin't'aaru	విణ్టారు	V;PRS;PL;2;NEUT
+verb	vinut'a	1.1	EpresPl3rdFemn	"Present,Plural,3rd person,Feminine,"	vin't'unnavi	విణ్టున్నవి	V;PRS;PL;3;FEM
+verb	vinut'a	1.1	EpresPl3rdFemn	"Present,Plural,3rd person,Feminine,"	vin't'avi	విణ్టవి	V;PRS;PL;3;FEM
+verb	vinut'a	1.1	EpresPl3rdMasc	"Present,Plural,3rd person,Masculine,"	vin't'unnaaru	విణ్టున్నారు	V;PRS;PL;3;MASC
+verb	vinut'a	1.1	EpresPl3rdMasc	"Present,Plural,3rd person,Masculine,"	vin't'aaru	విణ్టారు	V;PRS;PL;3;MASC
+verb	vinut'a	1.1	EpresPl3rdNeut	"Present,Plural,3rd person,Neutral,"	vin't'unnavi	విణ్టున్నవి	V;PRS;PL;3;NEUT
+verb	vinut'a	1.1	EpresPl3rdNeut	"Present,Plural,3rd person,Neutral,"	vin't'avi	విణ్టవి	V;PRS;PL;3;NEUT
+verb	vinut'a	1.1	EpresSg1stFemn	"Present,Singular,1st person,Feminine,"	vin't'unnaanu	విణ్టున్నాను	V;PRS;SG;1;FEM
+verb	vinut'a	1.1	EpresSg1stFemn	"Present,Singular,1st person,Feminine,"	vin't'aanu	విణ్టాను	V;PRS;SG;1;FEM
+verb	vinut'a	1.1	EpresSg1stMasc	"Present,Singular,1st person,Masculine,"	vin't'unnaanu	విణ్టున్నాను	V;PRS;SG;1;MASC
+verb	vinut'a	1.1	EpresSg1stMasc	"Present,Singular,1st person,Masculine,"	vin't'aanu	విణ్టాను	V;PRS;SG;1;MASC
+verb	vinut'a	1.1	EpresSg1stNeut	"Present,Singular,1st person,Neutral,"	vin't'unnaanu	విణ్టున్నాను	V;PRS;SG;1;NEUT
+verb	vinut'a	1.1	EpresSg1stNeut	"Present,Singular,1st person,Neutral,"	vin't'aanu	విణ్టాను	V;PRS;SG;1;NEUT
+verb	vinut'a	1.1	EpresSg2ndFemn	"Present,Singular,2nd person,Feminine,"	vin't'unnaavu	విణ్టున్నావు	V;PRS;SG;2;FEM
+verb	vinut'a	1.1	EpresSg2ndFemn	"Present,Singular,2nd person,Feminine,"	vin't'aavu	విణ్టావు	V;PRS;SG;2;FEM
+verb	vinut'a	1.1	EpresSg2ndMasc	"Present,Singular,2nd person,Masculine,"	vin't'unnaavu	విణ్టున్నావు	V;PRS;SG;2;MASC
+verb	vinut'a	1.1	EpresSg2ndMasc	"Present,Singular,2nd person,Masculine,"	vin't'aavu	విణ్టావు	V;PRS;SG;2;MASC
+verb	vinut'a	1.1	EpresSg2ndNeut	"Present,Singular,2nd person,Neutral,"	vin't'unnaavu	విణ్టున్నావు	V;PRS;SG;2;NEUT
+verb	vinut'a	1.1	EpresSg2ndNeut	"Present,Singular,2nd person,Neutral,"	vin't'aavu	విణ్టావు	V;PRS;SG;2;NEUT
+verb	vinut'a	1.1	EpresSg3rdFemn	"Present,Singular,3rd person,Feminine,"	vin't'unnadi	విణ్టున్నది	V;PRS;SG;3;FEM
+verb	vinut'a	1.1	EpresSg3rdFemn	"Present,Singular,3rd person,Feminine,"	vin't'un'di	విణ్టుణ్ది	V;PRS;SG;3;FEM
+verb	vinut'a	1.1	EpresSg3rdMasc	"Present,Singular,3rd person,Masculine,"	vin't'unnaad'u	విణ్టున్నాడు	V;PRS;SG;3;MASC
+verb	vinut'a	1.1	EpresSg3rdMasc	"Present,Singular,3rd person,Masculine,"	vin't'aad'u	విణ్టాడు	V;PRS;SG;3;MASC
+verb	vinut'a	1.1	EpresSg3rdNeut	"Present,Singular,3rd person,Neutral,"	vin't'unnadi	విణ్టున్నది	V;PRS;SG;3;NEUT
+verb	vinut'a	1.1	EpresSg3rdNeut	"Present,Singular,3rd person,Neutral,"	vin't'un'di	విణ్టుణ్ది	V;PRS;SG;3;NEUT
+verb	vinut'a	1.1	FpastPl1stFemn	"Past,Plural,1st person,Feminine,"	vin't'imi	విణ్టిమి	V;PST;PL;1;FEM
+verb	vinut'a	1.1	FpastPl1stMasc	"Past,Plural,1st person,Masculine,"	vin't'imi	విణ్టిమి	V;PST;PL;1;MASC
+verb	vinut'a	1.1	FpastPl1stNeut	"Past,Plural,1st person,Neutral,"	vin't'imi	విణ్టిమి	V;PST;PL;1;NEUT
+verb	vinut'a	1.1	FpastPl2ndFemn	"Past,Plural,2nd person,Feminine,"	vin't'iri	విణ్టిరి	V;PST;PL;2;FEM
+verb	vinut'a	1.1	FpastPl2ndMasc	"Past,Plural,2nd person,Masculine,"	vin't'iri	విణ్టిరి	V;PST;PL;2;MASC
+verb	vinut'a	1.1	FpastPl2ndNeut	"Past,Plural,2nd person,Neutral,"	vin't'iri	విణ్టిరి	V;PST;PL;2;NEUT
+verb	vinut'a	1.1	FpastPl3rdFemn	"Past,Plural,3rd person,Feminine,"	vinenu	వినెను	V;PST;PL;3;FEM
+verb	vinut'a	1.1	FpastPl3rdFemn	"Past,Plural,3rd person,Feminine,"	vininavi	వినినవి	V;PST;PL;3;FEM
+verb	vinut'a	1.1	FpastPl3rdMasc	"Past,Plural,3rd person,Masculine,"	viniri	వినిరి	V;PST;PL;3;MASC
+verb	vinut'a	1.1	FpastPl3rdMasc	"Past,Plural,3rd person,Masculine,"	vininaaru	వినినారు	V;PST;PL;3;MASC
+verb	vinut'a	1.1	FpastPl3rdNeut	"Past,Plural,3rd person,Neutral,"	vinenu	వినెను	V;PST;PL;3;NEUT
+verb	vinut'a	1.1	FpastPl3rdNeut	"Past,Plural,3rd person,Neutral,"	vininavi	వినినవి	V;PST;PL;3;NEUT
+verb	vinut'a	1.1	FpastSg1stFemn	"Past,Singular,1st person,Feminine,"	vin't'ini	విణ్టిని	V;PST;SG;1;FEM
+verb	vinut'a	1.1	FpastSg1stMasc	"Past,Singular,1st person,Masculine,"	vin't'ini	విణ్టిని	V;PST;SG;1;MASC
+verb	vinut'a	1.1	FpastSg1stNeut	"Past,Singular,1st person,Neutral,"	vin't'ini	విణ్టిని	V;PST;SG;1;NEUT
+verb	vinut'a	1.1	FpastSg2ndFemn	"Past,Singular,2nd person,Feminine,"	vin't'ivi	విణ్టివి	V;PST;SG;2;FEM
+verb	vinut'a	1.1	FpastSg2ndMasc	"Past,Singular,2nd person,Masculine,"	vin't'ivi	విణ్టివి	V;PST;SG;2;MASC
+verb	vinut'a	1.1	FpastSg2ndNeut	"Past,Singular,2nd person,Neutral,"	vin't'ivi	విణ్టివి	V;PST;SG;2;NEUT
+verb	vinut'a	1.1	FpastSg3rdFemn	"Past,Singular,3rd person,Feminine,"	vinenu	వినెను	V;PST;SG;3;FEM
+verb	vinut'a	1.1	FpastSg3rdFemn	"Past,Singular,3rd person,Feminine,"	vininadi	వినినది	V;PST;SG;3;FEM
+verb	vinut'a	1.1	FpastSg3rdFemn	"Past,Singular,3rd person,Feminine,"	vinin'di	వినిణ్ది	V;PST;SG;3;FEM
+verb	vinut'a	1.1	FpastSg3rdMasc	"Past,Singular,3rd person,Masculine,"	vinenu	వినెను	V;PST;SG;3;MASC
+verb	vinut'a	1.1	FpastSg3rdMasc	"Past,Singular,3rd person,Masculine,"	vininaad'u	వినినాడు	V;PST;SG;3;MASC
+verb	vinut'a	1.1	FpastSg3rdNeut	"Past,Singular,3rd person,Neutral,"	vinenu	వినెను	V;PST;SG;3;NEUT
+verb	vinut'a	1.1	FpastSg3rdNeut	"Past,Singular,3rd person,Neutral,"	vininadi	వినినది	V;PST;SG;3;NEUT
+verb	vinut'a	1.1	FpastSg3rdNeut	"Past,Singular,3rd person,Neutral,"	vinin'di	వినిణ్ది	V;PST;SG;3;NEUT
+verb	vinut'a	1.1	GfutrPl1stFemn	"Future,Plural,1st person,Feminine,"	vinedamu	వినెదము	V;FUT;PL;1;FEM
+verb	vinut'a	1.1	GfutrPl1stMasc	"Future,Plural,1st person,Masculine,"	vinedamu	వినెదము	V;FUT;PL;1;MASC
+verb	vinut'a	1.1	GfutrPl1stNeut	"Future,Plural,1st person,Neutral,"	vinedamu	వినెదము	V;FUT;PL;1;NEUT
+verb	vinut'a	1.1	GfutrPl2ndFemn	"Future,Plural,2nd person,Feminine,"	vinedaru	వినెదరు	V;FUT;PL;2;FEM
+verb	vinut'a	1.1	GfutrPl2ndFemn	"Future,Plural,2nd person,Feminine,"	vineiru	వినెఇరు	V;FUT;PL;2;FEM
+verb	vinut'a	1.1	GfutrPl2ndMasc	"Future,Plural,2nd person,Masculine,"	vinedaru	వినెదరు	V;FUT;PL;2;MASC
+verb	vinut'a	1.1	GfutrPl2ndMasc	"Future,Plural,2nd person,Masculine,"	vineiru	వినెఇరు	V;FUT;PL;2;MASC
+verb	vinut'a	1.1	GfutrPl2ndNeut	"Future,Plural,2nd person,Neutral,"	vinedaru	వినెదరు	V;FUT;PL;2;NEUT
+verb	vinut'a	1.1	GfutrPl2ndNeut	"Future,Plural,2nd person,Neutral,"	vineiru	వినెఇరు	V;FUT;PL;2;NEUT
+verb	vinut'a	1.1	GfutrPl3rdFemn	"Future,Plural,3rd person,Feminine,"	vinedaru	వినెదరు	V;FUT;PL;3;FEM
+verb	vinut'a	1.1	GfutrPl3rdFemn	"Future,Plural,3rd person,Feminine,"	vineiru	వినెఇరు	V;FUT;PL;3;FEM
+verb	vinut'a	1.1	GfutrPl3rdMasc	"Future,Plural,3rd person,Masculine,"	vinedaru	వినెదరు	V;FUT;PL;3;MASC
+verb	vinut'a	1.1	GfutrPl3rdMasc	"Future,Plural,3rd person,Masculine,"	vineiru	వినెఇరు	V;FUT;PL;3;MASC
+verb	vinut'a	1.1	GfutrPl3rdNeut	"Future,Plural,3rd person,Neutral,"	vined'ini	వినెడిని	V;FUT;PL;3;NEUT
+verb	vinut'a	1.1	GfutrPl3rdNeut	"Future,Plural,3rd person,Neutral,"	vineini	వినెఇని	V;FUT;PL;3;NEUT
+verb	vinut'a	1.1	GfutrSg1stFemn	"Future,Singular,1st person,Feminine,"	vinedanu	వినెదను	V;FUT;SG;1;FEM
+verb	vinut'a	1.1	GfutrSg1stMasc	"Future,Singular,1st person,Masculine,"	vinedanu	వినెదను	V;FUT;SG;1;MASC
+verb	vinut'a	1.1	GfutrSg1stNeut	"Future,Singular,1st person,Neutral,"	vinedanu	వినెదను	V;FUT;SG;1;NEUT
+verb	vinut'a	1.1	GfutrSg2ndFemn	"Future,Singular,2nd person,Feminine,"	vinedavu	వినెదవు	V;FUT;SG;2;FEM
+verb	vinut'a	1.1	GfutrSg2ndFemn	"Future,Singular,2nd person,Feminine,"	vineivu	వినెఇవు	V;FUT;SG;2;FEM
+verb	vinut'a	1.1	GfutrSg2ndMasc	"Future,Singular,2nd person,Masculine,"	vinedavu	వినెదవు	V;FUT;SG;2;MASC
+verb	vinut'a	1.1	GfutrSg2ndMasc	"Future,Singular,2nd person,Masculine,"	vineivu	వినెఇవు	V;FUT;SG;2;MASC
+verb	vinut'a	1.1	GfutrSg2ndNeut	"Future,Singular,2nd person,Neutral,"	vinedavu	వినెదవు	V;FUT;SG;2;NEUT
+verb	vinut'a	1.1	GfutrSg2ndNeut	"Future,Singular,2nd person,Neutral,"	vineivu	వినెఇవు	V;FUT;SG;2;NEUT
+verb	vinut'a	1.1	GfutrSg3rdFemn	"Future,Singular,3rd person,Feminine,"	vined'ini	వినెడిని	V;FUT;SG;3;FEM
+verb	vinut'a	1.1	GfutrSg3rdFemn	"Future,Singular,3rd person,Feminine,"	vineini	వినెఇని	V;FUT;SG;3;FEM
+verb	vinut'a	1.1	GfutrSg3rdMasc	"Future,Singular,3rd person,Masculine,"	vined'ini	వినెడిని	V;FUT;SG;3;MASC
+verb	vinut'a	1.1	GfutrSg3rdMasc	"Future,Singular,3rd person,Masculine,"	vineini	వినెఇని	V;FUT;SG;3;MASC
+verb	vinut'a	1.1	GfutrSg3rdNeut	"Future,Singular,3rd person,Neutral,"	vined'ini	వినెడిని	V;FUT;SG;3;NEUT
+verb	vinut'a	1.1	GfutrSg3rdNeut	"Future,Singular,3rd person,Neutral,"	vineini	వినెఇని	V;FUT;SG;3;NEUT
+verb	vinut'a	1.1	HaaffPl1stFemn	"Aorist affirmative,Plural,1st person,Feminine,"	vinudumu	వినుదుము	V;PL;1;FEM
+verb	vinut'a	1.1	HaaffPl1stMasc	"Aorist affirmative,Plural,1st person,Masculine,"	vinudumu	వినుదుము	V;PL;1;MASC
+verb	vinut'a	1.1	HaaffPl1stNeut	"Aorist affirmative,Plural,1st person,Neutral,"	vinudumu	వినుదుము	V;PL;1;NEUT
+verb	vinut'a	1.1	HaaffPl2ndFemn	"Aorist affirmative,Plural,2nd person,Feminine,"	vinuduru	వినుదురు	V;PL;2;FEM
+verb	vinut'a	1.1	HaaffPl2ndMasc	"Aorist affirmative,Plural,2nd person,Masculine,"	vinuduru	వినుదురు	V;PL;2;MASC
+verb	vinut'a	1.1	HaaffPl2ndNeut	"Aorist affirmative,Plural,2nd person,Neutral,"	vinuduru	వినుదురు	V;PL;2;NEUT
+verb	vinut'a	1.1	HaaffPl3rdFemn	"Aorist affirmative,Plural,3rd person,Feminine,"	vinunu	వినును	V;PL;3;FEM
+verb	vinut'a	1.1	HaaffPl3rdMasc	"Aorist affirmative,Plural,3rd person,Masculine,"	vinunu	వినును	V;PL;3;MASC
+verb	vinut'a	1.1	HaaffPl3rdNeut	"Aorist affirmative,Plural,3rd person,Neutral,"	vinunu	వినును	V;PL;3;NEUT
+verb	vinut'a	1.1	HaaffSg1stFemn	"Aorist affirmative,Singular,1st person,Feminine,"	vinudunu	వినుదును	V;SG;1;FEM
+verb	vinut'a	1.1	HaaffSg1stMasc	"Aorist affirmative,Singular,1st person,Masculine,"	vinudunu	వినుదును	V;SG;1;MASC
+verb	vinut'a	1.1	HaaffSg1stNeut	"Aorist affirmative,Singular,1st person,Neutral,"	vinudunu	వినుదును	V;SG;1;NEUT
+verb	vinut'a	1.1	HaaffSg2ndFemn	"Aorist affirmative,Singular,2nd person,Feminine,"	vinuduvu	వినుదువు	V;SG;2;FEM
+verb	vinut'a	1.1	HaaffSg2ndMasc	"Aorist affirmative,Singular,2nd person,Masculine,"	vinuduvu	వినుదువు	V;SG;2;MASC
+verb	vinut'a	1.1	HaaffSg2ndNeut	"Aorist affirmative,Singular,2nd person,Neutral,"	vinuduvu	వినుదువు	V;SG;2;NEUT
+verb	vinut'a	1.1	HaaffSg3rdFemn	"Aorist affirmative,Singular,3rd person,Feminine,"	vinunu	వినును	V;SG;3;FEM
+verb	vinut'a	1.1	HaaffSg3rdMasc	"Aorist affirmative,Singular,3rd person,Masculine,"	vinunu	వినును	V;SG;3;MASC
+verb	vinut'a	1.1	HaaffSg3rdNeut	"Aorist affirmative,Singular,3rd person,Neutral,"	vinunu	వినును	V;SG;3;NEUT
+verb	vinut'a	1.1	IanegPl1stFemn	"Aorist negative,Plural,1st person,Feminine,"	vinamu	వినము	V;PL;1;FEM
+verb	vinut'a	1.1	IanegPl1stMasc	"Aorist negative,Plural,1st person,Masculine,"	vinamu	వినము	V;PL;1;MASC
+verb	vinut'a	1.1	IanegPl1stNeut	"Aorist negative,Plural,1st person,Neutral,"	vinamu	వినము	V;PL;1;NEUT
+verb	vinut'a	1.1	IanegPl2ndFemn	"Aorist negative,Plural,2nd person,Feminine,"	vinaru	వినరు	V;PL;2;FEM
+verb	vinut'a	1.1	IanegPl2ndMasc	"Aorist negative,Plural,2nd person,Masculine,"	vinaru	వినరు	V;PL;2;MASC
+verb	vinut'a	1.1	IanegPl2ndNeut	"Aorist negative,Plural,2nd person,Neutral,"	vinaru	వినరు	V;PL;2;NEUT
+verb	vinut'a	1.1	IanegPl3rdFemn	"Aorist negative,Plural,3rd person,Feminine,"	vinaru	వినరు	V;PL;3;FEM
+verb	vinut'a	1.1	IanegPl3rdMasc	"Aorist negative,Plural,3rd person,Masculine,"	vinaru	వినరు	V;PL;3;MASC
+verb	vinut'a	1.1	IanegPl3rdNeut	"Aorist negative,Plural,3rd person,Neutral,"	vinavu	వినవు	V;PL;3;NEUT
+verb	vinut'a	1.1	IanegSg1stFemn	"Aorist negative,Singular,1st person,Feminine,"	vinanu	వినను	V;SG;1;FEM
+verb	vinut'a	1.1	IanegSg1stMasc	"Aorist negative,Singular,1st person,Masculine,"	vinanu	వినను	V;SG;1;MASC
+verb	vinut'a	1.1	IanegSg1stNeut	"Aorist negative,Singular,1st person,Neutral,"	vinanu	వినను	V;SG;1;NEUT
+verb	vinut'a	1.1	IanegSg2ndFemn	"Aorist negative,Singular,2nd person,Feminine,"	vinavu	వినవు	V;SG;2;FEM
+verb	vinut'a	1.1	IanegSg2ndMasc	"Aorist negative,Singular,2nd person,Masculine,"	vinavu	వినవు	V;SG;2;MASC
+verb	vinut'a	1.1	IanegSg2ndNeut	"Aorist negative,Singular,2nd person,Neutral,"	vinavu	వినవు	V;SG;2;NEUT
+verb	vinut'a	1.1	IanegSg3rdFemn	"Aorist negative,Singular,3rd person,Feminine,"	vinadu	వినదు	V;SG;3;FEM
+verb	vinut'a	1.1	IanegSg3rdMasc	"Aorist negative,Singular,3rd person,Masculine,"	vinad'u	వినడు	V;SG;3;MASC
+verb	vinut'a	1.1	IanegSg3rdNeut	"Aorist negative,Singular,3rd person,Neutral,"	vinadu	వినదు	V;SG;3;NEUT
+verb	vinut'a	1.1	JimprPl1stFemn	"Imperative,Plural,1st person,Feminine,"	vinudamu	వినుదము	V;IMP;PL;1;FEM
+verb	vinut'a	1.1	JimprPl1stFemn	"Imperative,Plural,1st person,Feminine,"	vinudaamu	వినుదాము	V;IMP;PL;1;FEM
+verb	vinut'a	1.1	JimprPl1stMasc	"Imperative,Plural,1st person,Masculine,"	vinudamu	వినుదము	V;IMP;PL;1;MASC
+verb	vinut'a	1.1	JimprPl1stMasc	"Imperative,Plural,1st person,Masculine,"	vinudaamu	వినుదాము	V;IMP;PL;1;MASC
+verb	vinut'a	1.1	JimprPl1stNeut	"Imperative,Plural,1st person,Neutral,"	vinudamu	వినుదము	V;IMP;PL;1;NEUT
+verb	vinut'a	1.1	JimprPl1stNeut	"Imperative,Plural,1st person,Neutral,"	vinudaamu	వినుదాము	V;IMP;PL;1;NEUT
+verb	vinut'a	1.1	JimprPl2ndFemn	"Imperative,Plural,2nd person,Feminine,"	vinuvan'd'i	వినువణ్డి	V;IMP;PL;2;FEM
+verb	vinut'a	1.1	JimprPl2ndMasc	"Imperative,Plural,2nd person,Masculine,"	vinuvan'd'i	వినువణ్డి	V;IMP;PL;2;MASC
+verb	vinut'a	1.1	JimprPl2ndNeut	"Imperative,Plural,2nd person,Neutral,"	vinuvan'd'i	వినువణ్డి	V;IMP;PL;2;NEUT
+verb	vinut'a	1.1	JimprSg2ndFemn	"Imperative,Singular,2nd person,Feminine,"	vinu	విను	V;IMP;SG;2;FEM
+verb	vinut'a	1.1	JimprSg2ndFemn	"Imperative,Singular,2nd person,Feminine,"	vinumu	వినుము	V;IMP;SG;2;FEM
+verb	vinut'a	1.1	JimprSg2ndMasc	"Imperative,Singular,2nd person,Masculine,"	vinu	విను	V;IMP;SG;2;MASC
+verb	vinut'a	1.1	JimprSg2ndMasc	"Imperative,Singular,2nd person,Masculine,"	vinumu	వినుము	V;IMP;SG;2;MASC
+verb	vinut'a	1.1	JimprSg2ndNeut	"Imperative,Singular,2nd person,Neutral,"	vinu	విను	V;IMP;SG;2;NEUT
+verb	vinut'a	1.1	JimprSg2ndNeut	"Imperative,Singular,2nd person,Neutral,"	vinumu	వినుము	V;IMP;SG;2;NEUT
+verb	vinut'a	1.1	KprhbPl2ndFemn	"Prohibitive,Plural,2nd person,Feminine,"	vinakan'd'i	వినకణ్డి	V;PL;2;FEM
+verb	vinut'a	1.1	KprhbPl2ndMasc	"Prohibitive,Plural,2nd person,Masculine,"	vinakan'd'i	వినకణ్డి	V;PL;2;MASC
+verb	vinut'a	1.1	KprhbPl2ndNeut	"Prohibitive,Plural,2nd person,Neutral,"	vinakan'd'i	వినకణ్డి	V;PL;2;NEUT
+verb	vinut'a	1.1	KprhbSg2ndFemn	"Prohibitive,Singular,2nd person,Feminine,"	vinaku	వినకు	V;SG;2;FEM
+verb	vinut'a	1.1	KprhbSg2ndMasc	"Prohibitive,Singular,2nd person,Masculine,"	vinaku	వినకు	V;SG;2;MASC
+verb	vinut'a	1.1	KprhbSg2ndNeut	"Prohibitive,Singular,2nd person,Neutral,"	vinaku	వినకు	V;SG;2;NEUT
